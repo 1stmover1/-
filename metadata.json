@@ -1,0 +1,7 @@
+{
+  "name": "AI 활용 스터디모임 - 세종 (AI Study Group - Sejong)",
+  "description": "An innovative AI application for generating humorous and engaging composite photos. Users upload two distinct individual photos, and AI seamlessly integrates them into various themed scenarios.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
